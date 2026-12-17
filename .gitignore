@@ -1,0 +1,4 @@
+dpiconic/node_modules/
+dpiconic/dist/
+dpiconic/.vite/
+*.log

@@ -1,0 +1,19 @@
+{
+  "contract": "Responsive informational homepage for DP-Iconic, with clear parent-brand story, subsidiary pathways for Iconic Water and Iconic Farms, red/blue/white brand system, and labeled image placeholders.",
+  "targetViewports": ["1440x900", "768x900", "375x812"],
+  "accessibility": { "status": "pass", "evidence": "Semantic header, nav, main, sections, buttons, link, labels and visible mobile navigation toggle were verified in the browser snapshot." },
+  "responsive": { "status": "pass", "evidence": "Desktop and mobile renders were captured; the two-column hero/cards collapse to one column and the full nav becomes a labeled menu button at 390px." },
+  "contentStates": {
+    "loading": { "status": "not-applicable", "reason": "Static informational site with no asynchronous content." },
+    "empty": { "status": "not-applicable", "reason": "No data-driven collection is rendered." },
+    "error": { "status": "not-applicable", "reason": "No network-backed content is rendered." },
+    "partial": { "status": "not-applicable", "reason": "All page sections are local and available." },
+    "success": { "status": "pass", "evidence": "Homepage renders with both subsidiaries, story, approach and contact sections visible." },
+    "permission": { "status": "not-applicable", "reason": "No authenticated or permissioned action exists." }
+  },
+  "renderedEvidence": [
+    { "viewport": "1440x900", "artifact": "desktop-home.png", "observation": "Desktop hero, story, companies and approach sections render with stable two-column layout." },
+    { "viewport": "768x900", "artifact": "tablet-home.png", "observation": "Tablet layout keeps the hierarchy readable and transitions the header to a compact navigation control." },
+    { "viewport": "375x812", "artifact": "mobile-home.png", "observation": "Mobile layout collapses cleanly and navigation is available through the menu toggle." }
+  ]
+}
