@@ -99,7 +99,19 @@ h2 { font-size: clamp(2.8rem, 5vw, 5.7rem); line-height: .97; letter-spacing: -.
 .contact h2 { font-size: clamp(3.3rem, 7vw, 7rem); margin: 35px 0 28px; }
 .contact-note { color: #ffe4d3; max-width: 470px; font-size: 16px; line-height: 1.65; margin-bottom: 38px; }
 .contact-email { color: white; text-decoration: none; font: 500 clamp(1.1rem, 2vw, 1.65rem) 'DM Mono'; border-bottom: 1px solid rgba(255,255,255,.7); padding-bottom: 10px; }
-.contact-meta { display: flex; gap: 35px; margin-top: 120px; color: #ffd1bd; }
+.contact-grid { display: grid; grid-template-columns: .9fr 1.1fr; align-items: center; gap: 8vw; }
+.contact-meta { display: flex; flex-wrap: wrap; gap: 15px 28px; margin-top: 90px; color: #ffd1bd; }
+.contact-form-wrap { padding: 34px; border: 1px solid rgba(255,255,255,.35); background: rgba(126,34,43,.12); }
+.form-fields { display: grid; grid-template-columns: 1fr 1fr; gap: 23px 20px; }
+.inquiry-form label { display: flex; flex-direction: column; gap: 9px; color: #fff2e8; font: 500 10px 'DM Mono', monospace; letter-spacing: .09em; text-transform: uppercase; }
+.inquiry-form .form-field-wide { grid-column: 1 / -1; }
+.inquiry-form input, .inquiry-form textarea { width: 100%; border: 0; border-bottom: 1px solid rgba(255,255,255,.55); border-radius: 0; padding: 11px 0; background: transparent; color: white; font: 14px 'DM Sans', sans-serif; letter-spacing: 0; text-transform: none; resize: vertical; }
+.inquiry-form input::placeholder, .inquiry-form textarea::placeholder { color: rgba(255,255,255,.62); }
+.inquiry-form input:focus, .inquiry-form textarea:focus { outline: none; border-color: white; }
+.inquiry-form label:focus-within { color: white; }
+.inquiry-submit { display: inline-flex; align-items: center; margin-top: 24px; padding: 14px 18px; background: var(--paper); color: var(--blue); font-size: 12px; font-weight: 700; }
+.inquiry-submit:hover .arrow { transform: translate(3px, -3px); }
+.form-note { margin: 17px 0 0; color: #ffe4d3; font-size: 12px; line-height: 1.6; }
 .footer { background: #c94243; color: rgba(255,255,255,.72); padding: 25px 5vw; display: flex; justify-content: space-between; align-items: center; gap: 30px; font: 10px 'DM Mono'; letter-spacing: .06em; }
 .footer .brand-lockup { filter: brightness(0) invert(1); }
 .footer-links { display: flex; gap: 25px; align-items: center; }
@@ -112,5 +124,6 @@ h2 { font-size: clamp(2.8rem, 5vw, 5.7rem); line-height: .97; letter-spacing: -.
   .hero { display: flex; flex-direction: column; align-items: stretch; min-height: auto; padding-top: 75px; padding-bottom: 105px; gap: 55px; } h1 { font-size: clamp(3.4rem, 14vw, 5.8rem); } .hero-visual { height: 430px; min-height: 0; box-shadow: 12px 12px 0 rgba(16,40,74,.08); } .scroll-cue { left: 7vw; bottom: 35px; }
   .statement, .companies, .approach, .impact { padding-top: 80px; padding-bottom: 85px; } .statement-grid, .approach, .impact { grid-template-columns: 1fr; gap: 45px; } .statement h2 { font-size: clamp(2.8rem, 13vw, 4.8rem); }
   .section-heading { align-items: start; flex-direction: column; gap: 20px; } .section-aside { text-align: left; } .company-selector { flex-direction: column; align-items: flex-start; gap: 16px; } .company-panel.selected { grid-template-columns: 1fr; gap: 35px; } .company-photo { height: 340px; } .company-copy h3 { font-size: clamp(2.8rem, 13vw, 4.8rem); }
-  .approach-art { height: 360px; order: 2; } .approach-copy { order: 1; } .impact-word { font-size: clamp(1.35rem, 7vw, 2.8rem); } .contact-meta { flex-wrap: wrap; gap: 12px 22px; margin-top: 85px; } .footer { padding: 22px 7vw; flex-wrap: wrap; } .footer-links { order: 3; width: 100%; justify-content: space-between; gap: 12px; } .footer > button { margin-left: auto; }
+  .approach-art { height: 360px; order: 2; } .approach-copy { order: 1; } .impact-word { font-size: clamp(1.35rem, 7vw, 2.8rem); } .contact-grid { grid-template-columns: 1fr; gap: 45px; } .contact-form-wrap { padding: 25px 20px; } .contact-meta { gap: 12px 22px; margin-top: 70px; } .footer { padding: 22px 7vw; flex-wrap: wrap; } .footer-links { order: 3; width: 100%; justify-content: space-between; gap: 12px; } .footer > button { margin-left: auto; }
 }
+@media (max-width: 480px) { .form-fields { grid-template-columns: 1fr; } .inquiry-form .form-field-wide { grid-column: auto; } }
